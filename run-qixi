@@ -1,0 +1,4 @@
+#!/bin/sh
+# 不用安装：在仓库目录里直接跑。
+here=$(cd "$(dirname "$0")" && pwd)
+PYTHONPATH="$here${PYTHONPATH:+:$PYTHONPATH}" exec python3 -B -m qixi "$@"

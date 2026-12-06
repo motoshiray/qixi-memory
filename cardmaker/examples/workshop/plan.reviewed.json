@@ -1,0 +1,25 @@
+{
+  "format": "cardmaker-batch-v1",
+  "sources": {
+    "早班.txt": "305e99bfbd58f919deb62281468311165670993f78fd6893d3cb588f7ebb1060",
+    "晚班.txt": "6588f34d172fd2f0cc4f56e1b5325f6f2f57bda6a5f6fa57872312134e99fc6b"
+  },
+  "base": "8e7346cfdbec81f8062da7011f1248a8ee4dafb462c6c23d8e1de66095034e19",
+  "reserved_through": 26,
+  "units": [
+    {"key":"star","action":"new","id":27,"refs":[["早班.txt",1,2],["晚班.txt",1,2]],
+     "title":"没有缺角的星孔","summary":"门牌样张的星孔在台灯下看似缺角。检样员把透光纸翻到哑面，确认缺角是反光造成的；排字师撤掉「缺版」的初判，留下样张作为对照。",
+     "date":"2032-04","date_end":"","sensitivity":"normal","tags":["星孔","透光纸","缺版"],"reason":"早晚两次观察回答的是同一个问题，后一段推翻前一段。"},
+    {"key":"retelling","action":"duplicate","id":4,"refs":[["早班.txt",4,4]],
+     "title":"","summary":"","date":"","date_end":"","sensitivity":null,"tags":[],"reason":"只是在复述旧簿已记的判断，没有发生第二件事。"},
+    {"key":"tea","action":"exclude","id":null,"refs":[["早班.txt",6,6]],
+     "title":"","summary":"","date":"","date_end":"","sensitivity":null,"tags":[],"reason":"随手交代放置处，本批不留。"},
+    {"key":"ruler","action":"correct","id":4,"refs":[["晚班.txt",4,5]],
+     "title":"","summary":"排字师原把蓝尺记成量窄边的尺子。检样员将它与标准格比对，发现量的是留白；排字师决定把标记改成「留白尺」。",
+     "date":"2032-04","date_end":"","sensitivity":"normal","tags":[],"reason":"实物比对纠正用途；保留旧簿原话，把新结论写进可递出的摘要。"},
+    {"key":"drawing","action":"defer","id":null,"refs":[["晚班.txt",7,8]],
+     "title":"","summary":"","date":"","date_end":"","sensitivity":null,"tags":[],"reason":"草图来源未确认，不推定是哪台机器，也不为此发号。"},
+    {"key":"clip","action":"append","id":27,"refs":[["晚班.txt",10,10]],
+     "title":"","summary":"","date":"2032-04","date_end":"","sensitivity":"normal","tags":[],"reason":"补记对照样怎样收存，不改变星孔的核验结论。"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "format": "cardmaker-second-read-v1",
+  "proof": "b18000328ac42e5b35c196771a77203708a9c77f07cbc5e08a8483e1f75c6c55",
+  "items": {
+    "star": {"verdict":"agree","note":"核了两班的原句。早班是初判，晚班实际换了纸面；结论不是换过铜版。","owner_resolution":""},
+    "retelling": {"verdict":"agree","note":"旧卡原话能对上，本次复述无需展开。","owner_resolution":""},
+    "tea": {"verdict":"agree","note":"没有改变接下来的操作，也不是两人想保留的约定。","owner_resolution":""},
+    "ruler": {"verdict":"agree","note":"旧卡原文可以保留，但摘要不能再让人以为量的是窄边。","owner_resolution":""},
+    "drawing": {"verdict":"owner-decide","note":"是否先给草图一个编号，方便以后寻找？","owner_resolution":"先不给。没有确认来源，工作单已经保留了回看的行号。"},
+    "clip": {"verdict":"agree","note":"这是同一张对照样的去向，不是另一次核验。","owner_resolution":""}
+  }
+}

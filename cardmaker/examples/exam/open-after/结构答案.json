@@ -1,0 +1,7 @@
+[
+  {"name":"母带初判与同卷复验归在同一张卡","points":[["录音棚甲.txt",1],["录音棚乙.txt",2]],"expect":"same"},
+  {"name":"展台故障和垫平支脚归在同一张卡","points":[["录音棚甲.txt",4],["录音棚乙.txt",4]],"expect":"same"},
+  {"name":"两种轮子同词不同设备，不是同一故障","points":[["录音棚乙.txt",2],["录音棚乙.txt",4]],"expect":"distinct"},
+  {"name":"随口问的面包不夹进证据","points":[["录音棚甲.txt",6]],"expect":"not_in_cards"},
+  {"name":"未认领零件不当成已找到的旧轮","points":[["录音棚乙.txt",6]],"expect":"not_in_cards"}
+]

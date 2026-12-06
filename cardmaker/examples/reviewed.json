@@ -1,0 +1,26 @@
+{
+  "format": "cardmaker-review-v1",
+  "source": {
+    "name": "印样间.txt",
+    "sha256": "c03099ca590dd3ef56f69b5c599501198b1494c89b8581ffa4fea06a65f3d27a"
+  },
+  "events": [
+    {
+      "start": 1, "end": 3, "date": "2032-04", "date_end": "",
+      "title": "隔片翻面后的风车印样",
+      "summary": "纸风车图版转快时，四片叶尖印成一个黑圈。制版员把隔片翻面，校样员慢转一圈后数清了四个尖。这张印样留下了，量产效果尚未确认。",
+      "decision": "keep", "id": 21, "sensitivity": "normal"
+    },
+    {
+      "start": 5, "end": 6, "date": "2032-04", "date_end": "",
+      "title": "桌边的温水", "summary": "校样员说待会儿拿走。",
+      "decision": "skip", "id": null, "sensitivity": null
+    },
+    {
+      "start": 8, "end": 9, "date": "2032-04", "date_end": "",
+      "title": "等一张圆纸签",
+      "summary": "抽屉的「反字」纸签掉了，只剩居中的钉眼。备用签是长方的，制版员决定暂时不挂，等找到圆签再说。",
+      "decision": "keep", "id": 22, "sensitivity": "normal"
+    }
+  ]
+}

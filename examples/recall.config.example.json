@@ -1,0 +1,26 @@
+{
+  "mode": "observe",
+  "max_cards": 2,
+  "budget_chars": 1200,
+  "min_matched": 2,
+  "min_coverage": 0.5,
+  "title_match_counts": true,
+  "pool": 10,
+  "sensitive": "skip",
+  "state_dir": "",
+  "gate": {
+    "min_content_chars": 6,
+    "stop_words": [
+      "不要回忆",
+      "先别回忆",
+      "别提醒",
+      "不要提醒",
+      "不用递卡",
+      "别递卡",
+      "不要递卡",
+      "no recall"
+    ],
+    "narrow_before": false,
+    "narrow_remember": true
+  }
+}
